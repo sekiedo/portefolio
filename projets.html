@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Les projets réalisés par ALDAAS Baraa." />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Projets | ALDAAS Baraa</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-md" aria-label="Navigation principale">
+        <div class="container">
+          <a class="navbar-brand" href="index.html" aria-label="Accueil - ALDAAS Baraa">
+            <img src="images/logo-pomme.png" alt="Logo pomme" class="site-logo" />
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal"
+            aria-controls="menu-principal" aria-expanded="false" aria-label="Afficher le menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menu-principal">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+              <li class="nav-item"><a class="nav-link active" href="projets.html">Projets</a></li>
+              <li class="nav-item"><a class="nav-link" href="experience.html">Expérience</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="page-intro" aria-labelledby="titre-projets">
+        <p class="eyebrow">Portfolio</p>
+        <h1 id="titre-projets">Mes projets</h1>
+        <p>Voici les projets que je réalise ou que j'aimerais réaliser.</p>
+      </section>
+
+      <section class="project-grid" aria-label="Liste des projets">
+        <article class="card projet-card featured">
+          <div class="card-body">
+            <span class="project-number">01 — Projet principal</span>
+            <h2>Jeu vidéo sur Roblox</h2>
+            <p>
+              Je développe un jeu sur Roblox avec Roblox Studio. Le projet me permet
+              de créer des mécaniques de jeu, d'apprendre Luau et de construire
+              une expérience agréable pour les joueurs.
+            </p>
+            <ul class="tech-list" aria-label="Technologies utilisées">
+              <li>Roblox Studio</li>
+              <li>Luau</li>
+              <li>Conception de jeu</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card projet-card">
+          <div class="card-body">
+            <span class="project-number">02</span>
+            <h2>Portfolio personnel</h2>
+            <p>
+              Ce portfolio présente mon parcours, mes projets et mes compétences.
+              Je l'ai construit avec HTML, CSS, Bootstrap et JavaScript.
+            </p>
+            <ul class="tech-list" aria-label="Technologies utilisées">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Bootstrap</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card projet-card">
+          <div class="card-body">
+            <span class="project-number">03</span>
+            <h2>Travailler dans une grande entreprise internationale</h2>
+            <p>
+              Plus tard, j'aimerais travailler dans une grande entreprise internationale.
+              Cet objectif me motive à améliorer mes compétences en programmation,
+              à progresser en anglais et à apprendre à travailler avec une équipe.
+            </p>
+            <ul class="tech-list" aria-label="Technologies utilisées">
+              <li>Développement</li>
+              <li>Travail d'équipe</li>
+              <li>Anglais</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <p>&copy; 2026 ALDAAS Baraa</p>
+        <button type="button" id="btn-theme" class="btn btn-outline-primary">Mode sombre</button>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

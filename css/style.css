@@ -18,6 +18,9 @@ img {
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   font-family: "Segoe UI", Arial, sans-serif;
   font-size: 18px;
   line-height: 1.5;
@@ -71,6 +74,8 @@ header ul {
 
 /* contenu */
 main {
+  flex: 1;
+  width: 100%;
   max-width: 960px;
   margin: 0 auto;
   padding: 40px 24px;

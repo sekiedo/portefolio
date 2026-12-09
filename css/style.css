@@ -187,6 +187,25 @@ form button:hover {
   background-color: var(--foncee);
 }
 
+/* bouton troll */
+.troll summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  background-color: var(--principale);
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 10px 24px;
+  font-weight: 700;
+}
+
+.troll img {
+  display: block;
+  width: 300px;
+  margin-top: 16px;
+  border-radius: 10px;
+}
+
 /* footer */
 footer {
   padding: 20px;

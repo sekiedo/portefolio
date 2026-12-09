@@ -226,6 +226,13 @@ form button:hover {
   border-radius: 10px;
 }
 
+.meimei {
+  display: block;
+  width: 300px;
+  margin-top: 32px;
+  border-radius: 10px;
+}
+
 /* footer */
 footer {
   padding: 20px;

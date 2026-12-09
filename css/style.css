@@ -226,8 +226,14 @@ form button:hover {
   border-radius: 10px;
 }
 
+.bas-accueil {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+}
+
 .meimei {
-  display: block;
   width: 300px;
   margin-top: 32px;
   border: 4px solid var(--principale);
@@ -281,5 +287,9 @@ footer p {
 
   .soyjak {
     display: none;
+  }
+
+  .bas-accueil {
+    flex-direction: column;
   }
 }

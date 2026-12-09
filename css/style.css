@@ -230,6 +230,7 @@ form button:hover {
   display: block;
   width: 300px;
   margin-top: 32px;
+  border: 4px solid var(--principale);
   border-radius: 10px;
 }
 

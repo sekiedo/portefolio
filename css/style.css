@@ -149,7 +149,7 @@ main ul {
   justify-content: center;
   align-items: center;
   gap: 24px;
-  max-width: 1200px;
+  max-width: 1600px;
 }
 
 .contact {
@@ -158,7 +158,7 @@ main ul {
 }
 
 .soyjak {
-  width: 180px;
+  width: 380px;
 }
 
 form {

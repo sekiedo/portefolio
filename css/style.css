@@ -144,9 +144,21 @@ main ul {
 }
 
 /* form contact */
+.page-contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  max-width: 1200px;
+}
+
 .contact {
+  flex: 1;
   max-width: 600px;
-  margin: 0 auto;
+}
+
+.soyjak {
+  width: 180px;
 }
 
 form {
@@ -245,5 +257,9 @@ footer p {
   .presentation {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .soyjak {
+    display: none;
   }
 }

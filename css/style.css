@@ -138,6 +138,14 @@ main ul {
   font-weight: 700;
 }
 
+.troll-projets {
+  grid-column: 2 / 4;
+  justify-self: center;
+  align-self: center;
+  width: 380px;
+  border-radius: 10px;
+}
+
 .projet.vedette {
   grid-column: span 2;
   border-color: var(--principale);
@@ -252,6 +260,10 @@ footer p {
 
   .projet.vedette {
     grid-column: span 1;
+  }
+
+  .troll-projets {
+    grid-column: auto;
   }
 
   .presentation {
